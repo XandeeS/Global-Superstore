@@ -4,7 +4,7 @@ Análise exploratória de dados e dashboard em Streamlit sobre o dataset **Globa
 
 ## Estrutura do Projeto
 - `data/` — Dataset `Global_Superstore2.csv`
-- `docs/` — Relatório e planeamento (`Projeto final GlobalSuperStore.pdf`)
+- `docs/` — Relatório e planeamento (`planeamento_dashboard.pdf`)
 - `notebooks/` — Análise exploratória (`analise_exploratoria.ipynb`)
 - `src/` — Funções de dados (`processamento_dados.py`) e app (`dashboard.py`)
 
