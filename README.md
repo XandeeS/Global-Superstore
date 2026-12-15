@@ -1,8 +1,7 @@
 # Global Superstore — Exploratory Data Analysis & Streamlit Dashboard
 
 Exploratory data analysis (EDA) and interactive **Streamlit** dashboard built on the **Global Superstore** retail dataset, examining sales performance, profitability, regional trends, and product categories[cite: 14].
-
-**Author:** Alexandre Sousa 
+ 
 
 ---
 
