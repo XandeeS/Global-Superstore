@@ -35,5 +35,5 @@ Exploratory data analysis (EDA) and interactive **Streamlit** dashboard built on
 
 3. Run the Streamlit dashboard (adjusting the script path inside `src/` if needed):
    ```bash
-   streamlit run src/app.py
+   streamlit run src/dashboard.py
    ```
